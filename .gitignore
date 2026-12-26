@@ -1,0 +1,15 @@
+.DS_Store
+.obsidian/
+temp/
+*.tmp
+
+# Личные данные — остаются локально, в публичный репозиторий не идут
+/plans/
+/journal/
+/notes/
+/research/
+/posts/
+/study/
+
+# Локальные права Claude Code
+.claude/settings.local.json

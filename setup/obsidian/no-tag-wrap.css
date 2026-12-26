@@ -1,0 +1,13 @@
+/* Теги в таблицах — в одну строку, без переносов и дефисов */
+a.tag {
+  white-space: nowrap !important;
+}
+
+.markdown-preview-view table th,
+.markdown-preview-view table td,
+.markdown-source-view.mod-cm6 .cm-table-widget table th,
+.markdown-source-view.mod-cm6 .cm-table-widget table td {
+  hyphens: none !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}

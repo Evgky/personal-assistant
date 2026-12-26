@@ -1,0 +1,55 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read(./**)",
+      "Edit(./**)",
+      "Bash(ls *)",
+      "Bash(pwd)",
+      "Bash(date *)",
+      "Bash(grep *)",
+      "Bash(rg *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)"
+    ],
+    "deny": [
+      "Edit(./.env)",
+      "Edit(./.env.*)",
+      "Edit(./.claude/settings.local.json)"
+    ],
+    "ask": [
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(rm *)",
+      "Bash(mkdir *)",
+      "Bash(touch *)",
+      "Bash(ln *)",
+      "Bash(chmod *)",
+      "Bash(chown *)",
+      "Bash(tee *)",
+      "Bash(sed *)",
+      "Bash(perl *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(find *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git checkout *)",
+      "Bash(git reset *)",
+      "Bash(git restore *)",
+      "Bash(git clean *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(gh *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(rsync *)",
+      "Bash(scp *)",
+      "Bash(dd *)",
+      "Bash(truncate *)"
+    ]
+  }
+}
